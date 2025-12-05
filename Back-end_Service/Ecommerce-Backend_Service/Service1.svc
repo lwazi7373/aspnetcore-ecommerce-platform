@@ -1,0 +1,1 @@
+﻿<%@ ServiceHost Language="C#" Debug="true" Service="IFM2B_Group_Prac_Service.Service1" CodeBehind="Service1.svc.cs" %>

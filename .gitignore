@@ -1,0 +1,22 @@
+# Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# NuGet packages
+packages/
+
+# Build
+*.dll
+*.pdb
+
+# Local DB
+AppData/*.mdf
+AppData/*.ldf
+
+# Publish directory
+publish/
